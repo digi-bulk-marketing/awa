@@ -1,9 +1,14 @@
 # AWA
 
-- Rebranding ID: 67b16b0b86ad575d83085319
-- User ID: 67a5f9ed43eca2868c74a01f
-- App name: AWA
-- Product name: Button Sender
+AWA by AWA.
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/awa/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/awa/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/awa/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **AWA** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/awa/releases/latest) and reinstall.
